@@ -1,7 +1,7 @@
 [ostr.io](https://ostr.io)
 ======
 
-One service for all modern web applications needs - [Prerendering](https://ostr.io/info/prerendering), [Monitoring](https://ostr.io/info/monitoring), [Domain Name Protection](https://ostr.io/info/domain-names-protection), [Web-Analytics](https://ostr.io/info/web-analytics), [Web-CRON](https://ostr.io/info/web-cron).
+One service for all modern web applications needs - [Prerendering](https://prerendering.com/), [Monitoring](https://snmp-monitoring.com/), [Domain Name Protection](https://domain-protection.info/), [Web-Analytics](https://ostr.io/info/web-analytics), [Web-CRON](https://web-cron.info/).
 
 ### ToC
  - [ostr.io documentation](https://github.com/VeliovGroup/ostrio#ostrio-documentation):
@@ -20,6 +20,6 @@ One service for all modern web applications needs - [Prerendering](https://ostr.
     * [Linux](https://github.com/VeliovGroup/ostrio#linux-tutorials)
  - Get in touch:
     * <a href="mailto:info@ostr.io" target="_parent">Send us a message</a>
+    * [Chat with us](https://m.me/ostrio.service)
     * Follow us on [Twitter](https://twitter.com/ostrio_service)
     * Like and subscribe at [Facebook](https://www.facebook.com/ostrio.service)
-    * Follow at [Google+](https://plus.google.com/+OstrIo)
