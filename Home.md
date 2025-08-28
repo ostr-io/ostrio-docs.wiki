@@ -1,6 +1,6 @@
 Web services for modern and legacy websites, web apps, e-commerce shops, IoT devices, social and corporate portals.
 
-<img width="1280" height="640" alt="ostr.io hero image" src="https://github.com/user-attachments/assets/87a386ef-4be6-4f9c-9615-cae90f4ce3aa" />
+<img height="640" alt="ostr.io hero image" src="https://github.com/user-attachments/assets/87a386ef-4be6-4f9c-9615-cae90f4ce3aa" />
 
 [ostr.io](https://ostr.io) is a unified web-services platform delivering uptime monitoring, proactive WebSec protection, web analytics, serverless CRON scheduler and SEO-boosting pre-rendering for websites, web apps, e-commerce shops and corporate portals. Every service is security-first, privacy-by-design and fully GDPR and CCPA compliant, with seamless usage on cloud, virtual or bare-metal environments.
 
