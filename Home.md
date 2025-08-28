@@ -1,25 +1,31 @@
-[ostr.io](https://ostr.io)
-======
+Web services for modern and legacy websites, web apps, e-commerce shops, IoT devices, social and corporate portals.
 
-One service for all modern web applications needs - [Prerendering](https://prerendering.com/), [Monitoring](https://snmp-monitoring.com/), [Domain Name Protection](https://domain-protection.info/), [Web-Analytics](https://ostr.io/info/web-analytics), [Web-CRON](https://web-cron.info/).
+<img width="1280" height="640" alt="ostr.io hero image" src="https://github.com/user-attachments/assets/87a386ef-4be6-4f9c-9615-cae90f4ce3aa" />
 
-### ToC
- - [ostr.io documentation](https://github.com/VeliovGroup/ostrio#ostrio-documentation):
-    * [Account Basics](https://github.com/VeliovGroup/ostrio#account-basics)
-    * [General User Support](https://github.com/VeliovGroup/ostrio#general-user-support)
-    * [__Prerendering__](https://github.com/VeliovGroup/ostrio#prerendering-spiderable--crawlable)
-    * [__Monitoring__](https://github.com/VeliovGroup/ostrio#monitoring)
-    * [__Analytics__](https://github.com/VeliovGroup/ostrio#analytics)
-    * [__Domains Protection__](https://github.com/VeliovGroup/ostrio#domains-protection)
-    * [__Web-CRON__](https://github.com/VeliovGroup/ostrio#web-cron)
-    * [Referral Program](https://github.com/VeliovGroup/ostrio/blob/master/docs/account/referral-program.md)
- - [Tutorials](https://github.com/VeliovGroup/ostrio#tutorials):
-    * [MongoDB](https://github.com/VeliovGroup/ostrio#mongodb-tutorials)
-    * [SSL/TLS certificates](https://github.com/VeliovGroup/ostrio#ssltls-certificates-tutorials)
-    * [Web Development](https://github.com/VeliovGroup/ostrio#web-development-tutorials)
-    * [Linux](https://github.com/VeliovGroup/ostrio#linux-tutorials)
- - Get in touch:
-    * <a href="mailto:info@ostr.io" target="_parent">Send us a message</a>
-    * [Chat with us](https://m.me/ostrio.service)
-    * Follow us on [Twitter](https://twitter.com/ostrio_service)
-    * Like and subscribe at [Facebook](https://www.facebook.com/ostrio.service)
+[ostr.io](https://ostr.io) is a unified web-services platform delivering uptime monitoring, proactive WebSec protection, web analytics, serverless CRON scheduler and SEO-boosting pre-rendering for websites, web apps, e-commerce shops and corporate portals. Every service is security-first, privacy-by-design and fully GDPR and CCPA compliant, with seamless usage on cloud, virtual or bare-metal environments.
+
+## Services
+
+- [__Pre-rendering SEO Middleware__](https://github.com/veliovgroup/ostrio/blob/master/docs/prerendering/README.md) — *Improve SEO and Web Vitals scores. Increase organic traffic from SERPs and AI agents/bots*
+- [__HTTP/SNMP Monitoring__](https://github.com/veliovgroup/ostrio/blob/master/docs/monitoring/README.md) — *Proactive monitoring for websites, APIs, microservices, servers, hardware, and IoT. Preventing incidents and reducing Mean Time to Repair*
+- [__Web Analytics__](https://github.com/veliovgroup/ostrio/blob/master/docs/analytics/README.md) — *Lightweight, GDPR/CCPA compliant, and real-time metrics with opensource code*
+- [__Web-CRON__](https://github.com/veliovgroup/ostrio/blob/master/docs/web-cron/README.md) — *Serverless Automation & Tasks Scheduler*
+- [__WebSec__](https://github.com/veliovgroup/ostrio/blob/master/docs/websec/README.md) — *Domains, DNS, SSL, and Whois Monitoring*
+
+## Account & Help
+
+- 👤 [Account Basics](https://github.com/veliovgroup/ostrio/blob/master/docs/account/README.md) — *Learn how to manage your account, contact, and other ostr.io features*
+- 🤝 [Get Help & Support](https://github.com/veliovgroup/ostrio/blob/master/docs/SUPPORT.md) — *General User Support*
+
+## Additional Info
+
+- [CHANGELOG](https://github.com/veliovgroup/ostrio/blob/master/HISTORY.md) — *Learn what's new*
+- [Sitemap](https://github.com/veliovgroup/ostrio/blob/master/SITEMAP.md)
+
+## Tutorials
+
+- [Tutorials](https://github.com/veliovgroup/ostrio/blob/master/tutorials/README.md) — *Dedicated tutorials focused on improvements and optimizations of SSL/TLS certificates, Web Development, SEO, Linux, and MongoDB*
+
+----
+
+> ▲ created and maintained by humans with ♥
